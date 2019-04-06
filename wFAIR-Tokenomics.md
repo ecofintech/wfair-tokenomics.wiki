@@ -12,7 +12,7 @@ Crabgrass: [https://we.riseup.net/fairdao](https://we.riseup.net/fairdao)
 ### Tokenomics
 
 * wFAIR: Wrapped Faircoin. Erc20 token backed 1:1 by a collateralized Faircoin.
-*iFAIR: [Income Fair](https://token.noblogs.org/post/2019/04/06/ifair-income-fair-smart-contract/#[en]). Erc20 Lescovex ISC (Income Smart Contract).
+* iFAIR: [Income Fair](https://token.noblogs.org/post/2019/04/06/ifair-income-fair-smart-contract/#[en]). Erc20 Lescovex ISC (Income Smart Contract).
 * dFAIR: DAO Fair. Token for participation in Aragon Network multisig organization.
 * (...more coming soon)
 
